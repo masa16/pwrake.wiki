@@ -121,10 +121,19 @@
 
 Rakefileの例:
 
-    desc "ncore=4 allow=ourhost*"
-    rule ".o" => ".c" do
-      sh "..."
-    end
+``` ruby
+desc "ncore=4 allow=ourhost*" # Rakeではdescをruleに指定できないが、Pwrakeではタスクプロパティの指定が可能。
+rule ".o" => ".c" do
+  sh "..."
+end
+
+(1..n).each do |i|
+  desc "ncore=2 steal=no" # 直後のタスクにのみ作用するため、ループの中に書く。
+  file "task#{i}" do
+    sh "..."
+  end
+end
+```
 
 オプション一覧 (一番左がデフォルト):
 
