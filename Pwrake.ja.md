@@ -67,7 +67,8 @@
         --clear-gfarm2fs             [Pw] Clear gfarm2fs mountpoints left after failure.
 
 ### pwrake_conf.yaml
-* `pwrake_conf.yaml` : このファイルが当該ディレクトリに存在すれば、これを読んでオプションを設定する。これによりPwrakeオプションをコマンドラインに記述する手間を省くことができる。詳細は...
+* `pwrake_conf.yaml` : このファイルが当該ディレクトリに存在すれば、これを読んでオプションを設定する。
+  これによりPwrakeオプションをコマンドラインに記述する手間を省くことができる。
 
 * Example (in YAML form):
 
