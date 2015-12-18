@@ -140,8 +140,8 @@ end
 
     ncore=integer     - タスクが使用するコア数
     exclusive=no|yes  - ノード内で排他的にタスクを実行
-    allow=hostname    - 実行を許可するホスト名 (ワイルドカード使用可)
-    deny=hostname     - 実行を拒否するホスト名（ワイルドカード使用可）
+    allow=hostname    - 実行を許可するホスト名 （ワイルドカード使用可）
+    deny=hostname     - 実行を拒否するホスト名 （ワイルドカード使用可）
     order=deny,allow|allow,deny - 評価の順序
     steal=yes|no      - タスクスチール（入力ファイルが存在するホスト以外での実行）を許可
 
