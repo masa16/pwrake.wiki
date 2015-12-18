@@ -51,14 +51,105 @@
 
 ## その他のオプション
 
-    -L, --logfile [FILE]                [Pw] Write log to FILE
-        --ssh-opt, --ssh-option OPTION  [Pw] Option passed to SSH
-        --pwrake-conf [FILE]            Pwrake configuation file in YAML:
+    -F, --hostfile FILE              [Pw] Read hostnames from FILE
+    -j, --jobs [N]                   [Pw] Number of threads at localhost (default: # of processors)
+    -L, --log, --log-dir [DIRECTORY] [Pw] Write log to DIRECTORY
+        --ssh-opt, --ssh-option OPTION
+                                     [Pw] Option passed to SSH
+        --filesystem FILESYSTEM      [Pw] Specify FILESYSTEM (nfs|gfarm)
+        --gfarm                      [Pw] FILESYSTEM=gfarm
+    -A, --disable-affinity           [Pw] Turn OFF affinity (AFFINITY=off)
+    -S, --disable-steal              [Pw] Turn OFF task steal
+    -d, --debug                      [Pw] Output Debug messages
+        --pwrake-conf [FILE]         [Pw] Pwrake configuation file in YAML
+        --show-conf, --show-config   [Pw] Show Pwrake configuration options
+        --report LOGDIR              [Pw] Report workflow statistics from LOGDIR to HTML and exit.
+        --clear-gfarm2fs             [Pw] Clear gfarm2fs mountpoints left after failure.
 
+### pwrake_conf.yaml
 * `pwrake_conf.yaml` : このファイルが当該ディレクトリに存在すれば、これを読んでオプションを設定する。これによりPwrakeオプションをコマンドラインに記述する手間を省くことができる。詳細は...
 
+* Example (in YAML form):
+
+        HOSTFILE: hosts
+        LOG_DIR: true
+        DISABLE_AFFINITY: true
+        DISABLE_STEAL: true
+        FAILED_TARGET: delete
+        PASS_ENV :
+         - ENV1
+         - ENV2
+
+* pwrake_conf.yaml オプション一覧:
+
+        HOSTFILE, HOSTS   nil(default, localhost)|filename
+        LOG_DIR, LOG      nil(default, No log output)|true(dirname="Pwrake%Y%m%d-%H%M%S")|dirname
+        LOG_FILE          default="pwrake.log"
+        TASK_CSV_FILE     default="task.csv"
+        COMMAND_CSV_FILE  default="command.csv"
+        GC_LOG_FILE       default="gc.log"
+        WORK_DIR          default=$PWD
+        FILESYSTEM        default(autodetect)|gfarm
+        SSH_OPTION        SSH option
+        SHELL_COMMAND     default=$SHELL
+        SHELL_RC          Run-Command when shell starts
+        PASS_ENV          (Array) Environment variables passed to SSH
+        HEARTBEAT         defulat=240 - Hearbeat interval in seconds 
+        FAILED_TARGET     rename(default)|delete|leave - Treatment of failed target files
+        FAILURE_TERMINATION wait(default)|kill|continue - Behavior of other tasks when a task is failed
+        QUEUE_PRIORITY          LIHR(default)|FIFO|LIFO|RANK
+        NOACTION_QUEUE_PRIORITY FIFO(default)|LIFO|RAND
+        SHELL_START_INTERVAL    default=0.012 (sec)
+        GRAPH_PARTITION         false(default)|true
+
+* Gfarmオプション:
+
+        DISABLE_AFFINITY    default=false
+        DISABLE_STEAL       default=false
+        GFARM_BASEDIR       default="/tmp"
+        GFARM_PREFIX        default="pwrake_$USER"
+        GFARM_SUBDIR        default='/'
+        MAX_GFWHERE_WORKER  default=8
+        GFARM2FS_OPTION     default=""
+        GFARM2FS_DEBUG      default=false
+        GFARM2FS_DEBUG_WAIT default=1
+
+## Taskプロパティ
+
+* Taskごとのオプションとして、Rakefile中のタスク定義直前の `desc` の文字列中に記述。
+
+Rakefileの例:
+
+    desc "ncore=4 allow=ourhost*"
+    rule ".o" => ".c" do
+      sh "..."
+    end
+
+オプション一覧 (一番左がデフォルト):
+
+    ncore=integer     - タスクが使用するコア数
+    exclusive=no|yes  - ノード内で排他的にタスクを実行
+    allow=hostname    - 実行を許可するホスト名 (ワイルドカード使用可)
+    deny=hostname     - 実行を拒否するホスト名（ワイルドカード使用可）
+    order=deny,allow|allow,deny - 評価の順序
+    steal=yes|no      - タスクスチール（入力ファイルが存在するホスト以外での実行）を許可
+
 ## Gfarm 関連
-* [Gfarm ホームページ](http://datafarm.apgrid.org/index.ja.html)
+* [Gfarmのサイト](http://oss-tsukuba.org/software/gfarm)
+* Gfarmを使用する場合、Pwrakeに含まれる `gfwhere-pipe` というコマンドを起動する。
+  このスクリプトは、Ruby/FFI (https://github.com/ffi/ffi) を用いるため、
+  下記のように Ruby/FFI のインストールしておく:
+
+      gem install ffi
+
+## グラフ分割スケジューリング
+* Pwrakeではグラフ分割スケジューリングのため METIS (http://www.cs.umn.edu/~metis/) を用いる。
+  グラフ分割スケジューリングを行う場合、METIS 5.1.0 のソースを取得し、コンパイルおよびインストールする（CMakeが必要）。
+* さらに RbMetis (https://github.com/masa16/rbmetis) を下記のようにインストールする。
+
+        gem install rbmetis -- \
+         --with-metis-include=/usr/local/include \
+         --with-metis-lib=/usr/local/lib
 
 ## Tested Platform
 * Ruby 2.2.2
