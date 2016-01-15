@@ -2,13 +2,17 @@
 
 計算機クラスタの各ノードのローカルストレージを利用して構築する分散ファイルシステムです。
 
-## Gfarmサイト
+## Gfarmのサイト
 
 * [Gfarmファイルシステム（NPO法人つくばOSS技術支援センター）](http://oss-tsukuba.org/software/gfarm)
 * [SourceForge](http://sourceforge.net/projects/gfarm/)
 * [ファイル共有とグリッド技術（Think IT記事）](https://thinkit.co.jp/series/4547)
 * [Gfarm@ベストシステムズ](http://www.bestsystems.co.jp/solutions/filesystems/gfarm.html)
 * [Gfarm@創夢](http://www.soum.co.jp/misc/takuya/gfarm/index.html)
+
+## Reference
+
+* [Osamu Tatebe, Kohei Hiraga, Noriyuki Soda, "Gfarm Grid File System", New Generation Computing, July 2010, Volume 28, Issue 3, pp 257-275](http://link.springer.com/article/10.1007%2Fs00354-009-0089-5)
 
 ## Gfarmファイルシステム構築に必要な計算機
 
@@ -24,7 +28,7 @@
 * クライアント
   * Gfarmファイルシステムにアクセスする計算機。
   * gfls など、Gfarmファイルシステムにアクセスするコマンド群が用意されている。
-  * gfarm2fs　により、FUSEを利用してユーザごとにGfarmファイルシステムをマウントできる。こちらを使うほうが便利。
+  * gfarm2fs により、FUSEを利用してユーザごとにGfarmファイルシステムをマウントできる。こちらを使うほうが便利。
 
 （これらの役割を1台の計算機が兼ねることも可能）
 
