@@ -12,7 +12,7 @@
 
 ## Reference
 
-* [Osamu Tatebe, Kohei Hiraga, Noriyuki Soda, "Gfarm Grid File System", New Generation Computing, July 2010, Volume 28, Issue 3, pp 257-275](http://link.springer.com/article/10.1007%2Fs00354-009-0089-5)
+* [Osamu Tatebe, Kohei Hiraga, Noriyuki Soda, "Gfarm Grid File System", New Generation Computing, July 2010, Volume 28, Issue 3, pp 257-275](http://link.springer.com/article/10.1007/s00354-009-0089-5)
 
 ## Gfarmファイルシステム構築に必要な計算機
 
