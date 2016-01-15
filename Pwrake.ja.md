@@ -146,7 +146,7 @@ end
     steal=yes|no      - タスクスチール（入力ファイルが存在するホスト以外での実行）を許可
 
 ## Gfarm 関連
-* [Gfarmファイルシステムとは](../Gfarm.ja)
+* [Gfarmファイルシステムとは](Gfarm.ja)
 * Gfarmを使用する場合、Pwrakeに含まれる `gfwhere-pipe` というコマンドを起動する。
   このスクリプトは、Ruby/FFI (https://github.com/ffi/ffi) を用いるため、
   下記のように Ruby/FFI のインストールしておく:
