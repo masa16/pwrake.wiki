@@ -44,4 +44,4 @@
 
 ## 注意点
 
-* ネット上で Gfarm version 1 の情報を見かけることがあるが、現在の Gfarm version 2 とは仕組みがかなり異なる。
+* ネット上で Gfarm version 1 の情報を見かけることがあるが、現在の Gfarm version 2 （2007年11月-）とは仕組みがかなり異なる。
