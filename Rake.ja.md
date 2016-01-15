@@ -14,6 +14,7 @@ Makeやantと異なり、RakeではRakefileの中でRubyの機能をどれでも
 * [GitHub](https://github.com/ruby/rake)
 * [RubyForge](http://rake.rubyforge.org/)
 * [Ruby 2.3.0 リファレンスマニュアル](http://docs.ruby-lang.org/ja/2.3.0/library/rake.html)
+* [Using the Rake Build Language - Martin Fowler](http://martinfowler.com/articles/rake.html)
 
 ## Rakefileの書き方（日本語）
 * http://www2s.biglobe.ne.jp/~idesaku/sss/tech/rake/
