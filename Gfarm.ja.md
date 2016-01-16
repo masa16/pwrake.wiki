@@ -49,3 +49,4 @@
 ## 注意事項
 
 * ネット上で Gfarm version 1 の情報を見かけることがあるが、現在の Gfarm version 2 （2007年11月～）とは仕組みが異なり、当てはまらないことがある。
+* Gfarmの昔のウエブサイト datafarm.apgrid.org は閉鎖。
