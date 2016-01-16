@@ -2,7 +2,7 @@
 
 計算機クラスタの各ノードのローカルストレージを利用して構築する分散ファイルシステムです。
 
-## Gfarmのサイト
+## リンク
 
 * [Gfarmファイルシステム（NPO法人つくばOSS技術支援センター）](http://oss-tsukuba.org/software/gfarm)
 * [SourceForge](http://sourceforge.net/projects/gfarm/)
@@ -14,11 +14,11 @@
 * [Gfarm@創夢](http://www.soum.co.jp/misc/takuya/gfarm/index.html)
   * [Gfarmとは](http://www.soum.co.jp/misc/takuya/gfarm/1.html)
 
-## Reference
+## 論文
 
 * [Osamu Tatebe, Kohei Hiraga, Noriyuki Soda, "Gfarm Grid File System", New Generation Computing, July 2010, Volume 28, Issue 3, pp 257-275](http://link.springer.com/article/10.1007/s00354-009-0089-5)
 
-## Gfarmファイルシステム構築に必要な計算機
+## Gfarmファイルシステムの構築に必要な計算機
 
 * メタデータサーバ
   * Gfarmファイルシステム全体を管理する計算機サーバ。マスター1台またはマスター＋スレーブを設置する。
@@ -35,7 +35,7 @@
 
 （これらの役割を1台の計算機が兼ねることも可能）
 
-## Gfarmの使いどころ
+## Gfarmの利点
 
 * 耐障害性
   * ファイルを複数のノードに自動複製しておけば、ファイルシステムノードがストレージだけでなく計算機ごと1台故障しても、運用を継続できる。
@@ -46,6 +46,6 @@
 * 遠隔地間のファイル共有
   * インターネットをまたいだクラスタ間で、Gfarmファイルシステムの設置が可能。
 
-## 注意点
+## 注意事項
 
-* ネット上で Gfarm version 1 の情報を見かけることがあるが、現在の Gfarm version 2 （2007年11月～）とは仕組みが異なる。
+* ネット上で Gfarm version 1 の情報を見かけることがあるが、現在の Gfarm version 2 （2007年11月～）とは仕組みが異なり、当てはまらないことがある。
