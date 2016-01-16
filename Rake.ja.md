@@ -7,7 +7,7 @@ RakeがRakefileを読む時は、loadにより実行します。
 つまりRakefileはRubyスクリプトなのですが、デザインの工夫によって、プログラムというよりはタスク定義に見えるように記述できます。
 このようなRakefileの特徴は、内部DSL (Internal Domain Specific Language)と呼ばれています。
 Makeやantと異なり、内部DSLであるRakefileでは、Rubyのプログラミングやライブラリをフルに活用できます。
-この特徴によってRakeは強力なツールであると言われており、これまで使われ続けています。
+この特徴によってRakeは強力なツールであると言われています。
 
 ## Rake sites
 * [GitHub](https://github.com/ruby/rake)
