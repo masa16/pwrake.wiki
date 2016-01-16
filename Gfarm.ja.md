@@ -7,9 +7,12 @@
 * [Gfarmファイルシステム（NPO法人つくばOSS技術支援センター）](http://oss-tsukuba.org/software/gfarm)
 * [SourceForge](http://sourceforge.net/projects/gfarm/)
   * [メーリングリスト](http://sourceforge.net/p/gfarm/mailman/)
-* [ファイル共有とグリッド技術（Think IT記事）](https://thinkit.co.jp/series/4547)
+* [Think IT連載 - ファイル共有とグリッド技術](https://thinkit.co.jp/series/4547)
+  * [広域ファイルシステム、Gfarm](https://thinkit.co.jp/article/772/1)
+  * [Gfarm広域ファイルシステムの設定と利用](https://thinkit.co.jp/article/791/1)
 * [Gfarm@ベストシステムズ](http://www.bestsystems.co.jp/solutions/filesystems/gfarm.html)
 * [Gfarm@創夢](http://www.soum.co.jp/misc/takuya/gfarm/index.html)
+  * [Gfarmとは](http://www.soum.co.jp/misc/takuya/gfarm/1.html)
 
 ## Reference
 
