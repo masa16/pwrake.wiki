@@ -4,10 +4,10 @@ Ruby 1.9以降はRuby本体に付属されており、Rubyがインストール�
 
 Makefileと同様、Rakeのタスク定義ファイルの名前はRakefileです。
 Rakefileは、Rakeからloadにより読み込まれるRubyスクリプトなのですが、
-デザインの工夫によって、プログラムというよりはタスク定義に見えるように記述できます。
+記述方法の工夫によって、プログラムというよりはタスク定義に見えるように記述できます。
 このようなRakefileの特徴は、内部DSL (Internal Domain Specific Language)と呼ばれています。
 Makeやantと異なり、内部DSLであるRakefileでは、Rubyのプログラミングやライブラリをフルに活用できます。
-この特徴によってRakeは強力なツールであると言われています。
+こうした特徴によって、Rakeは強力なツールであると言われています。
 
 ## Rake sites
 * [GitHub](https://github.com/ruby/rake)
