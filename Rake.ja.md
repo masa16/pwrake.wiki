@@ -2,9 +2,9 @@
 Rubyで実装された、UNIX Make に似たビルドツールです。
 Ruby 1.9以降はRuby本体に付属されており、RubyがインストールされていればRakeを使うことができます。
 
-Makefileと同様、Rakeのタスク定義ファイルのデフォルトの名前はRakefileです。
+Rakeのタスクを記述するファイルのデフォルトの名前はRakefileです。
 RakefileはRubyスクリプトなのですが、記述方法の工夫によって、スクリプトというよりはタスク定義に見えるように記述できます。
-このような設計は、内部DSL (Internal Domain Specific Language)と呼ばれています。
+このような設計のDSL(Internal Domain Specific Language)は、内部DSLと呼ばれています。
 内部DSLであるRakefileでは、Makeやantと異なり、Rubyのプログラミング能力やライブラリ機能をフルに活用できます。
 こうした特徴によって、Rakeは強力なツールであると言われています。
 
