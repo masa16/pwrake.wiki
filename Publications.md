@@ -1,3 +1,11 @@
+* 田中昌宏, 建部修見, 川島英之, 村田直郁, “すばるHSCデータ処理の性能調査とGfarm/Pwrakeの適用,” 情報処理学会研究報告ハイパフォーマンスコンピューティング（HPC）, 2015, vol. HPC-150, no. 36, pp. 1–8. ([web](http://id.nii.ac.jp/1001/00144601/))
+
+* 矢木大介, 村田健史, 笠原禎也, “科学衛星で観測された波形データ処理を用いた NICT サイエンスクラウド上での並列分散処理の評価,” 情報知識学会誌, vol. 25, no. 1, pp. 3–22, 2015. ([web](http://doi.org/10.2964/jsik_2015_002))
+
+* M. Tanaka and O. Tatebe, “Disk Cache-Aware Task Scheduling For Data-Intensive and Many-Task Workflow,” in IEEE Cluster 2014, 2014, pp. 167–175. ([web](http://dx.doi.org/10.1109/CLUSTER.2014.6968774))
+
+* 村田健史, 磯田総子, 渡邉英伸, 深沢圭一郎, 山本和憲, 建部修見, 田中昌宏, 木村映善, “NICTサイエンスクラウドによる大規模シミュレーションデータ分散可視化処理,” 宇宙航空研究開発機構研究開発報告: 宇宙科学情報解析論文誌, vol. 3, no. JAXA-RR-13–010, pp. 57–70, Mar. 2014. ([web](https://repository.exst.jaxa.jp/dspace/handle/a-is/15037))
+
 * 田中昌宏, 建部修見:
   ワークフローシステムPwrakeにおけるI/O性能を考慮したタスクスケジューリング．
   情報処理学会研究報告. Vol.2014-HPC-143, No.3, 2014
@@ -6,6 +14,8 @@
   [slide](http://www.hpcs.cs.tsukuba.ac.jp/~tanaka/publications/open/HPC143-03-tanaka-slide.pdf))
 
 * K. T. Murata, H. Watanabe, K. Yamamoto, E. Kimura, M. Tanaka, O. Tatebe, K. Ukawa, K. Muranaga, Y. Suzuki, and H. Kojima, “A high-speed data processing technique for time-sequential satellite observation data,” IEICE Commun. Express, vol. 3, no. 2, pp. 74–79, 2014. ([web](https://www.jstage.jst.go.jp/article/comex/3/2/3_74/_article))
+
+* 村田健史, 渡邉英伸, 山本和憲, 久保田康文, 建部修見, 田中昌宏, 深沢圭一郎, 木村映善, 鵜川健太郎, 村永和哉, 鈴木豊, 磯田総子, “Gfarm/PwrakeによるNICTサイエンスクラウドの並列分散処理技法,” 情報処理学会研究報告. [ハイパフォーマンスコンピューティング], 2013, vol. HPC-139, no. 9, pp. 1–6. ([web](http://id.nii.ac.jp/1001/00092437/))
 
 * 田中昌宏, 建部修見:
   大規模ワークフローに対応したPwrakeシステムの設計と実装,
