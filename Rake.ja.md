@@ -1,5 +1,5 @@
 ## Rakeとは
-Rubyで実装された、UNIXのmakeに似たビルドツールです。
+Rubyで実装されたUNIXのmakeのようなビルドツールです。
 Ruby 1.9以降はRuby本体に付属されており、RubyがインストールされていればRakeを使うことができます。
 
 Rakeのタスクを記述するファイルのデフォルト名はRakefileです。
