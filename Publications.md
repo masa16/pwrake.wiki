@@ -1,6 +1,6 @@
-* 村田健史, "Gfarm/Pwrakeを活用した様々な科学研究アプリケーションとそれを支える高速データ通信プロトコルの開発," [Gfarmシンポジウム2015](http://oss-tsukuba.org/event/gs2015)
+* 村田健史, "Gfarm/Pwrakeを活用した様々な科学研究アプリケーションとそれを支える高速データ通信プロトコルの開発," [Gfarmシンポジウム2015](http://oss-tsukuba.org/event/gs2015), 2015年12月
 
-* 田中昌宏, "Pwrake/Gfarmによるビッグデータ解析," [Gfarmワークショップ2015](http://oss-tsukuba.org/event/gw2015)
+* 田中昌宏, "Pwrake/Gfarmによるビッグデータ解析," [Gfarmワークショップ2015](http://oss-tsukuba.org/event/gw2015), 2015年9月
 
 * 田中昌宏, 建部修見, 川島英之, 村田直郁, “すばるHSCデータ処理の性能調査とGfarm/Pwrakeの適用,” 情報処理学会研究報告ハイパフォーマンスコンピューティング（HPC）, 2015, vol. HPC-150, no. 36, pp. 1–8. ([web](http://id.nii.ac.jp/1001/00144601/))
 
