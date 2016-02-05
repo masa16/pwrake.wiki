@@ -5,7 +5,7 @@ Rakeのタスクを記述するファイルのデフォルト名はRakefileで�
 Rakefileは実はRubyスクリプトなのですが、記述方法の工夫によって、タスク定義に見えるように記述できます。
 このような設計のDSL(Domain Specific Language)は、内部DSLと呼ばれています。
 内部DSLであるRakefileでは、Makeやantと異なり、Rubyのプログラミング能力やライブラリ機能をフルに活用できます。
-こうした特徴によって、Rakeは強力なツールであると言われています。
+こうした特徴によって、Rakeは強力なツールであるとされています。
 
 ## Rake sites
 * [GitHub](https://github.com/ruby/rake)
