@@ -1,1 +1,1 @@
-Moved, please see [[Pwrakeとは]].
+[[Pwrakeとは]] に移動しました。
