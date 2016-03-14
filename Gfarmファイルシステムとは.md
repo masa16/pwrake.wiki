@@ -1,6 +1,6 @@
 計算機クラスタの各ノードのローカルストレージを利用して構築する分散ファイルシステムです。
 
-![Gfarmファイルシステムの概要](wiki/images/Gfarm-overlook.jpg)
+![Gfarmファイルシステムの概要](images/Gfarm-overlook.jpg)
 
 ## リンク
 
