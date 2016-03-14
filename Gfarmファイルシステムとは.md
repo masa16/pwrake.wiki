@@ -1,5 +1,7 @@
 計算機クラスタの各ノードのローカルストレージを利用して構築する分散ファイルシステムです。
 
+![Gfarmファイルシステムの概要](wiki/images/Gfarm-overlook.jpg)
+
 ## リンク
 
 * [Gfarmファイルシステム（NPO法人つくばOSS技術支援センター）](http://oss-tsukuba.org/software/gfarm)
