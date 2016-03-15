@@ -1,6 +1,4 @@
-計算機クラスタの各ノードのローカルストレージを利用して構築する分散ファイルシステムです。
-
-![Gfarmファイルシステムの概要](images/Gfarm-overlook.png)
+計算機クラスタの各ノードのローカルストレージを利用して構築する分散ファイルシステムです
 
 ## リンク
 
@@ -20,7 +18,9 @@
 
 * [Osamu Tatebe, Kohei Hiraga, Noriyuki Soda, "Gfarm Grid File System", New Generation Computing, July 2010, Volume 28, Issue 3, pp 257-275](http://link.springer.com/article/10.1007/s00354-009-0089-5)
 
-## Gfarmファイルシステムの構築に必要な計算機
+## Gfarmファイルシステムの概要
+
+![Gfarmファイルシステムの概要](images/Gfarm-overlook.png)
 
 * メタデータサーバ (MDS)
   * Gfarmファイルシステム全体を管理する計算機サーバ。マスター1台またはマスター＋スレーブを設置する。
