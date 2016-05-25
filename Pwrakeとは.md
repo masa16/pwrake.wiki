@@ -16,15 +16,18 @@
   * その他、Gfarmファイルシステムの自動マウント機能など。
 
 ## インストール
-ソースコード(tgz/zip)をダウンロードし、サブディレクトリに移って次のコマンドを実行:
 
-    $ ruby setup.rb
-
-あるいは、RubyGems でインストール:
+RubyGems によるインストール:
 
     $ gem install pwrake
 
-rbenvを使っている場合などは、pwrakeコマンドを検索パスに反映させる必要があります。
+
+または、ソースコード(tgz/zip)をダウンロードし、サブディレクトリに移って次のコマンドを実行
+（この場合、[Parallel](https://github.com/grosser/parallel) を手動でインストールする必要があります）:
+
+    $ ruby setup.rb
+
+rbenvを使っている場合などは、インストール後、pwrakeコマンドを検索パスに反映させる必要があります。
 
     $ rbenv rehash
 
