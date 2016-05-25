@@ -24,6 +24,10 @@
 
     $ gem install pwrake
 
+rbenvを使っている場合などは、pwrakeコマンドを検索パスに反映させる必要があります。
+
+    $ rbenv rehash
+
 ## 使い方
 ### ローカルホストで最大4プロセスで並列実行:
 
