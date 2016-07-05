@@ -17,6 +17,8 @@
 ## 論文
 
 * [Osamu Tatebe, Kohei Hiraga, Noriyuki Soda, "Gfarm Grid File System", New Generation Computing, July 2010, Volume 28, Issue 3, pp 257-275](http://link.springer.com/article/10.1007/s00354-009-0089-5)
+* [建部修見, 曽田哲之, “広域分散ファイルシステムGfarm v2の実装と評価,” 情報処理学会研究報告 2007-HPC-113, 2007, pp. 7–12.](http://id.nii.ac.jp/1001/00028735/)
+* [建部 修見, 曽田 哲之, 関口 智嗣, “広域仮想ファイルシステムGfarm v2の設計と実装,” 情報処理学会研究報告 2004-HPC-99, 2004, vol. 2004, no. 81, pp. 145–150.](http://id.nii.ac.jp/1001/00029088/)
 
 ## Gfarmファイルシステムの概要
 
