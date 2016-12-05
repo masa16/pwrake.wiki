@@ -1,3 +1,27 @@
+* K. T. Murata, K. Muranaga, K. Yamamoto, Y. Nagaya, P. Pavarangkoon, S. Satoh, T. Mizuhara, E. Kimura, O. Tatebe, M. Tanaka, and S. Kawahara,
+  “Real-time 3D visualization of phased array weather radar data via concurrent processing in Science Cloud,”
+  in 2016 IEEE 7th Annual Information Technology, Electronics and Mobile Communication Conference ([IEMCON](http://iemcon.org/)), 2016, pp. 1–7.
+  ([web](http://ieeexplore.ieee.org/abstract/document/7746347/))
+
+* M. Tanaka and O. Tatebe,
+  “Design of Fault Tolerant Pwrake Workflow System Supported by Gfarm File System,”
+  in Proceedings of the 9th Workshop on Many-Task Computing on Clouds, Grids, and Supercomputers ([MTAGS2016](https://sites.google.com/site/mtags2016/)), 2016, pp. 7–12.
+  ([web](http://dl.acm.org/citation.cfm?id=3019080))
+
+* 田中昌宏, "ワークフローシステムPwrakeの耐障害性", [Gfarmワークショップ2016](http://oss-tsukuba.org/event/gw2016), 神戸, 2016年10月
+
+* 田中昌宏, "チュートリアル：ワークフローシステムPwrake", [Gfarmワークショップ2016](http://oss-tsukuba.org/event/gw2016), 神戸, 2016年10月
+
+* Masahiro Tanaka,
+  "[Pwrake: Distributed Workflow Engine based on Rake](http://rubykaigi.org/2016/presentations/masa16tanaka.html),"
+  [RubyKaigi2016](http://rubykaigi.org/2016), 京都, 2016年9月
+
+* 田中昌宏, 建部修見,
+  "ワークフローシステム Pwrake における耐障害機能"
+  情報処理学会研究報告ハイパフォーマンスコンピューティング（HPC）,
+  vol. 2016-HPC-155, no. 11, pp. 1–7., SWoPP2016松本, 2016年8月.
+  ([web](http://id.nii.ac.jp/1001/00174091/))
+
 * 村田健史, "Gfarm/Pwrakeを活用した様々な科学研究アプリケーションとそれを支える高速データ通信プロトコルの開発," [Gfarmシンポジウム2015](http://oss-tsukuba.org/event/gs2015), 2015年12月
 
 * 田中昌宏, "Pwrake/Gfarmによるビッグデータ解析," [Gfarmワークショップ2015](http://oss-tsukuba.org/event/gw2015), 2015年9月
