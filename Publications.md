@@ -43,6 +43,8 @@
 
 * K. T. Murata, H. Watanabe, K. Yamamoto, E. Kimura, M. Tanaka, O. Tatebe, K. Ukawa, K. Muranaga, Y. Suzuki, and H. Kojima, “A high-speed data processing technique for time-sequential satellite observation data,” IEICE Commun. Express, vol. 3, no. 2, pp. 74–79, 2014. ([web](https://www.jstage.jst.go.jp/article/comex/3/2/3_74/_article))
 
+* Murata, K. T., Watanabe, H., Kasahara, Y., Yagi, D., Kasai, Y., Ishii, S., Yamamoto, K., Kimura, E., Tanaka, M., Tatebe, O., Ukawa, K., Muranaga, K., Suzuki, Y. and Kojima, H., "New techniques of high-speed data processing for spacecraft observation data via NICT Science Cloud", IEICE-SANE2013-94, IEICE-113, No. 335, pp. 133-138, 2013. ([web](http://ci.nii.ac.jp/naid/110009903328/))
+
 * 村田健史, 渡邉英伸, 山本和憲, 久保田康文, 建部修見, 田中昌宏, 深沢圭一郎, 木村映善, 鵜川健太郎, 村永和哉, 鈴木豊, 磯田総子, “Gfarm/PwrakeによるNICTサイエンスクラウドの並列分散処理技法,” 情報処理学会研究報告. [ハイパフォーマンスコンピューティング], 2013, vol. HPC-139, no. 9, pp. 1–6. ([web](http://id.nii.ac.jp/1001/00092437/))
 
 * 田中昌宏, 建部修見:
