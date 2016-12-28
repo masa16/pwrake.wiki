@@ -98,8 +98,6 @@ rbenvを使っている場合などは、インストール後、pwrakeコマン
         WORK_DIR          default=$PWD
         FILESYSTEM        default(autodetect)|gfarm
         SSH_OPTION        SSH option
-        SHELL_COMMAND     default=$SHELL
-        SHELL_RC          Run-Command when shell starts
         PASS_ENV          (Array) Environment variables passed to SSH
         HEARTBEAT         defulat=240 - Hearbeat interval in seconds 
         FAILED_TARGET     rename(default)|delete|leave - Treatment of failed target files
