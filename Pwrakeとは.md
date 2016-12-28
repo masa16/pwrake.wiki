@@ -55,7 +55,7 @@ rbenvを使っている場合などは、インストール後、pwrakeコマン
 
         $ pwrake --hostfile=hosts
 
-## その他のオプション
+## コマンドラインオプション一覧
 
     -F, --hostfile FILE              [Pw] Read hostnames from FILE
     -j, --jobs [N]                   [Pw] Number of threads at localhost (default: # of processors)
@@ -69,7 +69,8 @@ rbenvを使っている場合などは、インストール後、pwrakeコマン
     -d, --debug                      [Pw] Output Debug messages
         --pwrake-conf [FILE]         [Pw] Pwrake configuation file in YAML
         --show-conf, --show-config   [Pw] Show Pwrake configuration options
-        --report LOGDIR              [Pw] Report workflow statistics from LOGDIR to HTML and exit.
+        --report LOGDIR              [Pw] Generate `report.html' (Report of workflow statistics) in LOGDIR and exit.
+        --report-image IMAGE_TYPE    [Pw] Gnuplot output format (png,jpg,svg etc.) in report.html.
         --clear-gfarm2fs             [Pw] Clear gfarm2fs mountpoints left after failure.
 
 ### pwrake_conf.yaml
@@ -106,9 +107,9 @@ rbenvを使っている場合などは、インストール後、pwrakeコマン
         NOACTION_QUEUE_PRIORITY FIFO(default)|LIFO|RAND
         SHELL_START_INTERVAL    default=0.012 (sec)
         GRAPH_PARTITION         false(default)|true
-
-* Gfarmオプション:
-
+        
+        # Gfarmオプション:
+        
         DISABLE_AFFINITY    default=false
         DISABLE_STEAL       default=false
         GFARM_BASEDIR       default="/tmp"
