@@ -177,9 +177,9 @@ end
          --with-metis-lib=/usr/local/lib
 
 ## Tested Platform
-* Ruby 2.2.2
-* Rake 10.4.2
-* CentOS 6.7
+* Ruby 2.4.0
+* Rake 12.0.0
+* CentOS 7.3
 
 ## 謝辞
 このソフトウェアは、以下の支援を受けて開発されました。
