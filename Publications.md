@@ -8,9 +8,9 @@
   in Proceedings of the 9th Workshop on Many-Task Computing on Clouds, Grids, and Supercomputers ([MTAGS2016](https://sites.google.com/site/mtags2016/)), 2016, pp. 7–12.
   ([web](http://dl.acm.org/citation.cfm?id=3019080))
 
-* 田中昌宏, "ワークフローシステムPwrakeの耐障害性", [Gfarmワークショップ2016](http://oss-tsukuba.org/event/gw2016), 神戸, 2016年10月
+* 田中昌宏, "[ワークフローシステムPwrakeの耐障害性](https://speakerdeck.com/masa16tanaka/pwrake-ft-gfarmws2016)", [Gfarmワークショップ2016](http://oss-tsukuba.org/event/gw2016), 神戸, 2016年10月
 
-* 田中昌宏, "チュートリアル：ワークフローシステムPwrake", [Gfarmワークショップ2016](http://oss-tsukuba.org/event/gw2016), 神戸, 2016年10月
+* 田中昌宏, "[チュートリアル：ワークフローシステムPwrake](https://speakerdeck.com/masa16tanaka/pwrake-tutorial-gfarmws2016)", [Gfarmワークショップ2016](http://oss-tsukuba.org/event/gw2016), 神戸, 2016年10月
 
 * Masahiro Tanaka,
   "[Pwrake: Distributed Workflow Engine based on Rake](http://rubykaigi.org/2016/presentations/masa16tanaka.html),"
