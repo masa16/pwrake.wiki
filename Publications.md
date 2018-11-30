@@ -1,3 +1,7 @@
+* Masahiro Tanaka, Osamu Tatebe, Hideyuki Kawashima: "Applying Pwrake Workflow System and Gfarm File System to Telescope Data Processing", [2018 IEEE International Conference on Cluster Computing (CLUSTER)](https://cluster2018.github.io/), pp. 113-122, Sep. 2018. ([web](https://ieeexplore.ieee.org/document/8514866))
+
+* 田中昌宏, 建部修見, 川島英之, "すばるHSCパイプラインのPwrake/Gfarmによる高速化手法の提案", 研究報告ハイパフォーマンスコンピューティング（HPC）, vol.2017-HPC-162, no.9, pp.1-8, Dec.2017. ([web](http://id.nii.ac.jp/1001/00184801/))
+
 * K. T. Murata, K. Muranaga, K. Yamamoto, Y. Nagaya, P. Pavarangkoon, S. Satoh, T. Mizuhara, E. Kimura, O. Tatebe, M. Tanaka, and S. Kawahara,
   “Real-time 3D visualization of phased array weather radar data via concurrent processing in Science Cloud,”
   in 2016 IEEE 7th Annual Information Technology, Electronics and Mobile Communication Conference ([IEMCON](http://iemcon.org/)), 2016, pp. 1–7.
