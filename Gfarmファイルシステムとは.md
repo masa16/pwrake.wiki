@@ -2,8 +2,8 @@
 
 ## リンク
 
-* [Gfarmファイルシステム（NPO法人つくばOSS技術支援センター）](http://oss-tsukuba.org/software/gfarm)
-  * インストール方法など
+* [Gfarmファイルシステムのサイト](http://oss-tsukuba.org/software/gfarm)
+  * GfarmをサポートするNPO法人つくばOSS技術支援センターのサイト。インストール方法など
 * [SourceForge](http://sourceforge.net/projects/gfarm/)
   * [メーリングリスト](http://sourceforge.net/p/gfarm/mailman/)
 * [Think IT連載 - ファイル共有とグリッド技術](https://thinkit.co.jp/series/4547)
