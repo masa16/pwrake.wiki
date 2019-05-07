@@ -88,13 +88,14 @@
 
 * 田中昌宏:
   「ワークフローシステムPwrakeによる科学データ処理」,
-  [次世代ネットワーク共有ファイルシステム"Gfarm"セミナー](http://datafarm.apgrid.org/event/seminar01), 2011年6月20日
+  次世代ネットワーク共有ファイルシステム"Gfarm"セミナー, 2011年6月20日
+  ([slide](http://www.hpcs.cs.tsukuba.ac.jp/~tanaka/publications/open/GfarmSeminar-tanaka01.pdf))
 
 * 田中昌宏，建部修見:
   「並列分散ワークフローシステム Pwrake による大規模データ処理」,
   [宇宙科学情報解析シンポジウム「宇宙科学と大規模データ」](http://www.isas.jaxa.jp/j/researchers/symp/2011/0216_plain.shtml)
   相模原市，2011年2月16日
-  [slide](http://www.isas.jaxa.jp/docs/PLAINnews/plainSympo22/PDFsiryo.html)
+  ([slide](http://www.isas.jaxa.jp/docs/PLAINnews/plainSympo22/PDFsiryo.html))
 
 * 田中昌宏，建部修見: 「並列分散ワークフローシステムPwrakeによる天文データ処理」,
   [第3回データ科学ワークショップ](http://www.kde.cs.tsukuba.ac.jp/datascience2010/)，
@@ -103,17 +104,17 @@
 * Masahiro Tanaka:
   "Pwrake: a Distributed Workflow Engine for e-Science", 
   [RubyConf X](http://rubyconf.org/),
-  New Orleans, LA, USA, 11-13 November 2010,
-  [slide](http://www.slideshare.net/masa16tanaka/ruby-conftanaka16),
-  [video](http://confreaks.net/videos/470-rubyconf2010-pwrake-a-distributed-workflow-engine-for-e-science)
+  New Orleans, LA, USA, 11-13 November 2010
+  ([slide](http://www.slideshare.net/masa16tanaka/ruby-conftanaka16),
+  [video](http://confreaks.net/videos/470-rubyconf2010-pwrake-a-distributed-workflow-engine-for-e-science))
 
 * 田中昌宏:
   "NArray and scientific computing with Ruby"，
   [日本Ruby会議2010](http://rubykaigi.org/2010/ja)，
-  つくば市，2010年8月27-29日,
-  [slide](http://www.slideshare.net/masa16tanaka/narray-and-scientific-computing-with-ruby),
+  つくば市，2010年8月27-29日
+  ([slide](http://www.slideshare.net/masa16tanaka/narray-and-scientific-computing-with-ruby),
   [video(nico)](http://www.nicovideo.jp/watch/sm11929384),
-  [video(ust)](http://www.ustream.tv/recorded/9216771)
+  [video(ust)](http://www.ustream.tv/recorded/9216771))
 
 * 田中昌宏:
   「並列分散ワークフロー処理システムの研究開発」,
@@ -122,9 +123,10 @@
 
 
 * 田中昌宏:
-  [ハンズオンセミナ：Pwrakeによる分散ワークフロー実行](http://www.hpcs.cs.tsukuba.ac.jp/~tanaka/publications/open/PwrakeHandsOn2010.pdf),
+  ハンズオンセミナ：Pwrakeによる分散ワークフロー実行,
   IPABセミナー/Gfarm Workshop 2010,
   2010年7月2日
+  ([slide](http://www.hpcs.cs.tsukuba.ac.jp/~tanaka/publications/open/PwrakeHandsOn2010.pdf))
 
 * Masahiro Tanaka, Osamu Tatebe:
   "[Pwrake: A parallel and distributed flexible workflow management tool for wide-area data intensive computing](http://portal.acm.org/citation.cfm?id=1851529)",
