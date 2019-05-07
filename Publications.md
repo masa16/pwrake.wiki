@@ -120,9 +120,10 @@
   [2010年光赤天連シンポジウム](http://www-ir.ess.sci.osaka-u.ac.jp/~misato/gopira2010/sub2.html)，
   三鷹市，2010年8月18-20日
 
+
 * 田中昌宏:
-  「[ハンズオンセミナ：Pwrakeによる分散ワークフロー実行](http://datafarm.apgrid.org/event/gfarm10/slide/GW10-Handson-2-1-Pwrake.pdf)」,
-  [IPABセミナー / Gfarm Workshop 2010](http://datafarm.apgrid.org/event/gfarm10/),
+  [ハンズオンセミナ：Pwrakeによる分散ワークフロー実行](http://www.hpcs.cs.tsukuba.ac.jp/~tanaka/publications/open/PwrakeHandsOn2010.pdf),
+  IPABセミナー/Gfarm Workshop 2010,
   2010年7月2日
 
 * Masahiro Tanaka, Osamu Tatebe:
