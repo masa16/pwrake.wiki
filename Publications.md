@@ -1,6 +1,6 @@
 * Masahiro Tanaka, Osamu Tatebe, Hideyuki Kawashima: "Applying Pwrake Workflow System and Gfarm File System to Telescope Data Processing", [2018 IEEE International Conference on Cluster Computing (CLUSTER)](https://cluster2018.github.io/), pp. 113-122, Sep. 2018. ([web](https://ieeexplore.ieee.org/document/8514866))
 
-* 吉田直紀, 高橋一郎, 川島英之, 田中昌宏, 建部修見, "すばるHSC サーベイによるビッグデータ宇宙論", 人工知能学会誌 特集：「物理学とAI」, Vol.33, No.4 (2018/7) ([web](https://www.ai-gakkai.or.jp/vol33_no4/))
+* 吉田直紀, 高橋一郎, 川島英之, 田中昌宏, 建部修見, "すばるHSC サーベイによるビッグデータ宇宙論", 人工知能学会誌 特集：「物理学とAI」, Vol.33, No.4 (2018/7) ([web](https://www.ai-gakkai.or.jp/vol33_no4/), [amazon](http://amzn.asia/d/jhOrKGU)))
 
 * 田中昌宏, 建部修見, 川島英之, "すばるHSCパイプラインのPwrake/Gfarmによる高速化手法の提案", 研究報告ハイパフォーマンスコンピューティング（HPC）, vol.2017-HPC-162, no.9, pp.1-8, Dec.2017. ([web](http://id.nii.ac.jp/1001/00184801/))
 
