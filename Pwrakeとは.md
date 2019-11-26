@@ -24,6 +24,14 @@
   * Pwrakeのスケジューリング機能により、タスクを実行する計算ノードとして、入力ファイルが保存されているノードを選択する。
   * その他、Gfarmファイルシステム自動マウントなど、Gfarm対応機能をPwrakeに実装。
 
+## 必要条件
+
+* Ruby バージョン 2.2.3 以降
+* Linux
+* 複数マシンでの実行に必要：
+  * SSH command
+  * 分散ファイルシステム (NFS, Gfarmなど)
+
 ## インストール
 
 RubyGems によるインストール:
@@ -79,12 +87,12 @@ rbenvを使っている場合などは、インストール後、pwrakeコマン
     -L, --log, --log-dir [DIRECTORY] [Pw] Write log to DIRECTORY
         --ssh-opt, --ssh-option OPTION
                                      [Pw] Option passed to SSH
-        --filesystem FILESYSTEM      [Pw] Specify FILESYSTEM (nfs|gfarm)
-        --gfarm                      [Pw] FILESYSTEM=gfarm
+        --filesystem FILESYSTEM      [Pw] Specify FILESYSTEM (nfs|gfarm2fs)
+        --gfarm                      [Pw] (obsolete; Start pwrake on Gfarm FS)
     -A, --disable-affinity           [Pw] Turn OFF affinity (AFFINITY=off)
     -S, --disable-steal              [Pw] Turn OFF task steal
     -d, --debug                      [Pw] Output Debug messages
-        --pwrake-conf [FILE]         [Pw] Pwrake configuation file in YAML
+        --pwrake-conf [FILE]         [Pw] Pwrake configuration file in YAML
         --show-conf, --show-config   [Pw] Show Pwrake configuration options
         --report LOGDIR              [Pw] Generate `report.html' (Report of workflow statistics) in LOGDIR and exit.
         --report-image IMAGE_TYPE    [Pw] Gnuplot output format (png,jpg,svg etc.) in report.html.
@@ -117,13 +125,18 @@ rbenvを使っている場合などは、インストール後、pwrakeコマン
         FILESYSTEM        default(autodetect)|gfarm
         SSH_OPTION        SSH option
         PASS_ENV          (Array) Environment variables passed to SSH
-        HEARTBEAT         defulat=240 - Hearbeat interval in seconds 
+        HEARTBEAT         default=240 - Hearbeat interval in seconds
+        RETRY             default=1 - The number of task retry
+        HOST_FAILURE      default=2 - The number of allowed continuous host failure (since v2.3)
         FAILED_TARGET     rename(default)|delete|leave - Treatment of failed target files
         FAILURE_TERMINATION wait(default)|kill|continue - Behavior of other tasks when a task is failed
-        QUEUE_PRIORITY          LIHR(default)|FIFO|LIFO|RANK
+        QUEUE_PRIORITY          LIFO(default)|FIFO|LIHR(LIfo&Highest-Rank-first; obsolete)
+        DISABLE_RANK_PRIORITY   false(default)|true - Disable rank-aware task scheduling (since v2.3)
+        RESERVE_NODE            false(default)|true - Reserve a node for tasks with ncore>1 (since v2.3)
         NOACTION_QUEUE_PRIORITY FIFO(default)|LIFO|RAND
         SHELL_START_INTERVAL    default=0.012 (sec)
         GRAPH_PARTITION         false(default)|true
+        REPORT_IMAGE            default=png
         
         # Gfarmオプション:
         
@@ -133,6 +146,7 @@ rbenvを使っている場合などは、インストール後、pwrakeコマン
         GFARM_PREFIX        default="pwrake_$USER"
         GFARM_SUBDIR        default='/'
         MAX_GFWHERE_WORKER  default=8
+        GFARM2FS_COMMAND    default='gfarm2fs'
         GFARM2FS_OPTION     default=""
         GFARM2FS_DEBUG      default=false
         GFARM2FS_DEBUG_WAIT default=1
@@ -160,7 +174,7 @@ end
 
 オプション一覧 (一番左がデフォルト):
 
-    ncore=integer     - タスクが使用するコア数
+    ncore=integer|rational - タスクが使用するコア数
     exclusive=no|yes  - ノード内で排他的にタスクを実行
     allow=hostname    - 実行を許可するホスト名 （ワイルドカード使用可）
     deny=hostname     - 実行を拒否するホスト名 （ワイルドカード使用可）
@@ -169,11 +183,9 @@ end
 
 ## Gfarm 関連
 * [Gfarmファイルシステムとは](Gfarmファイルシステムとは)
-* Gfarmを使用する場合、Pwrakeに含まれる `gfwhere-pipe` というコマンドを起動する。
-  このスクリプトは、Ruby/FFI (https://github.com/ffi/ffi) を用いるため、
-  下記のように Ruby/FFI のインストールしておく:
-
-      gem install ffi
+* Gfarmを使用する場合、Pwrakeに含まれる `gfwhere-pipe` というスクリプトを起動する。
+  このスクリプトは、Ruby標準ライブラリの Fiddle 経由で `libgfarm.so.1` を使用する（Pwrake ver.2.2.7 以降)。
+  `libgfarm.so.1` を見つけられるように、環境変数 `LD_LIBRARY_PATH` を正しく設定しておく。
 
 ## グラフ分割スケジューリング
 * Pwrakeではグラフ分割スケジューリングのため METIS (http://www.cs.umn.edu/~metis/) を用いる。
@@ -184,10 +196,7 @@ end
          --with-metis-include=/usr/local/include \
          --with-metis-lib=/usr/local/lib
 
-## Tested Platform
-* Ruby 2.4.0
-* Rake 12.0.0
-* CentOS 7.3
+## [文献](https://github.com/masa16/pwrake/wiki/Publications)
 
 ## 謝辞
 このソフトウェアは、以下の支援を受けて開発されました。
