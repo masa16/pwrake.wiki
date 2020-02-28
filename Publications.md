@@ -1,3 +1,5 @@
+* K. Machida and O. Tatebe, “GHOSTZ PW/GF: Distributed Parallel Homology Search System for Large-scale Metagenomic Analysis,” in 2019 IEEE International Conference on Big Data (Big Data), 2019, pp. 3692–3700. (https://doi.org/10.1109/BigData47090.2019.9006499)
+
 * Masahiro Tanaka, Osamu Tatebe, Hideyuki Kawashima: "Applying Pwrake Workflow System and Gfarm File System to Telescope Data Processing", [2018 IEEE International Conference on Cluster Computing (CLUSTER)](https://cluster2018.github.io/), pp. 113-122, Sep. 2018. ([web](https://ieeexplore.ieee.org/document/8514866))
 
 * 吉田直紀, 高橋一郎, 川島英之, 田中昌宏, 建部修見, "すばるHSC サーベイによるビッグデータ宇宙論", 人工知能学会誌 特集：「物理学とAI」, Vol.33, No.4 (2018/7) ([web](https://www.ai-gakkai.or.jp/vol33_no4/), [amazon](http://amzn.asia/d/jhOrKGU)))
